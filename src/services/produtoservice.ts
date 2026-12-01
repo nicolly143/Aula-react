@@ -18,7 +18,7 @@ async buscar(id: number){
             formulario.append('descricaoLonga', dados.descricaoLonga);
             formulario.append('precoPorkg', String (dados.precoPorKg));
             formulario.append('ativo', String (dados.ativo));
-            formulario.append('categotiaIds', JSON.stringify(dados.categoriasIds));
+            formulario.append('categotiaIds', JSON.stringify(dados.categoriaIds));
             formulario.append('imagem', arquivo );
             const resposta = await api.post <produto>('produtos', formulario)
             return resposta.data;
